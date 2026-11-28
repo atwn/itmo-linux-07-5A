@@ -2,7 +2,7 @@
   "paths": [
     "/etc/passwd",
     "/etc/group",
-    "/etc/ssh/sshd_config",
+    "/etc/hosts",
     "/tmp/mini_ids_5a_lab"
   ],
   "log_source": "journal",
