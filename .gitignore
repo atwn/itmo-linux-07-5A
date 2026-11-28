@@ -9,3 +9,5 @@ test_logs/
 materials/
 screenshots/
 /*.pdf
+/report/build_report.py
+/report/requirements.txt
