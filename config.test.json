@@ -1,0 +1,12 @@
+{
+  "paths": [
+    "/etc/passwd",
+    "/etc/group",
+    "/etc/hosts",
+    "/tmp/mini_ids_5a_lab"
+  ],
+  "log_source": "file",
+  "log_file": "test_logs/synthetic-security.log",
+  "failed_login_threshold": 3,
+  "failed_login_window_minutes": 5
+}

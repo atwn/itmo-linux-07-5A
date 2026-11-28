@@ -5,6 +5,7 @@ baseline.json
 events.log
 state.json
 evidence/
+test_logs/
 materials/
 screenshots/
 /*.pdf

@@ -17,7 +17,12 @@ class FileIntegrityTests(unittest.TestCase):
         self.file = self.watched / "first.txt"
         self.file.write_text("first", encoding="utf-8")
         self.config = self.root / "config.json"
-        mini_ids.write_json_atomic(self.config, {"paths": [str(self.watched)]})
+        mini_ids.write_json_atomic(self.config, {
+            "paths": [str(self.watched)], "log_source": "file",
+            "log_file": str(self.root / "test.log"),
+            "failed_login_threshold": 3, "failed_login_window_minutes": 5,
+        })
+        (self.root / "test.log").touch()
         for name, value in (("BASELINE", self.root / "baseline.json"),
                             ("EVENTS", self.root / "events.log"),
                             ("STATE", self.root / "state.json")):
