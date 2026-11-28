@@ -1,1 +1,10 @@
 .secrets/
+__pycache__/
+*.pyc
+baseline.json
+events.log
+state.json
+evidence/
+materials/
+screenshots/
+/*.pdf

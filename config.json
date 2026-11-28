@@ -1,0 +1,12 @@
+{
+  "paths": [
+    "/etc/passwd",
+    "/etc/group",
+    "/etc/ssh/sshd_config",
+    "/tmp/mini_ids_5a_lab"
+  ],
+  "log_source": "journal",
+  "log_file": "test_logs/suspicious.log",
+  "failed_login_threshold": 3,
+  "failed_login_window_minutes": 5
+}
